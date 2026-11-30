@@ -11,7 +11,7 @@ I build AI agents, inference runtimes, and search systems. I write most of my ba
 | Project | What I built |
 | --- | --- |
 | [LLM Inference Runtime](https://github.com/amxson/llm-inference-runtime) · [Live profiler](https://llm.amarasfaw.com/#/runtime) | A PyTorch runtime with request-local KV caching, continuous batching, and token streaming. Qwen2.5-0.5B reached **76.8 tokens/s at four concurrent requests** on an NVIDIA T4 and matched vLLM on all 720 paired FP32 outputs. |
-| [Recall](https://github.com/amxson/recall) · [Search demo](https://recall.amarasfaw.com/) | A local-first Chrome extension that searches saved pages using BM25 and on-device embeddings in Rust and WebAssembly. It ranked the relevant passage first for **47 of 50 queries** across 40 FastAPI docs, with **0.28 ms median retrieval latency** on that benchmark. |
+| [Recall](https://github.com/amxson/recall) · [Search demo](https://recall.amarasfaw.com/) · [Add to Chrome](https://chromewebstore.google.com/detail/recall/hgfalkafpdgjdnkijabmboagnlagomjj) | A local-first Chrome extension that searches saved pages using BM25 and on-device embeddings in Rust and WebAssembly. It ranked the relevant passage first for **47 of 50 queries** across 40 FastAPI docs, with **0.28 ms median retrieval latency** on that benchmark. |
 | [ResolveAI](https://github.com/amxson/resolveai-support-platform) · [Support demo](https://resolveai.amarasfaw.com/) | A FastAPI support workspace that triages tickets, retrieves policies, drafts replies, and routes cases for review or escalation. The public demo runs on sample tickets and requires no API key. |
 
 ## Smaller builds
