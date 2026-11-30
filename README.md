@@ -1,28 +1,21 @@
 # Amar Asfaw
 
-**AI engineering · backend systems · full-stack development**
+**Software Engineer | Backend & AI**
 
-I work across model internals and the applications around them: implementing learning algorithms, building inference services, and connecting APIs to usable interfaces. My repositories include both focused learning experiments and larger application projects.
+I build AI agents, inference runtimes, and search systems. I write most of my backend code in Python and Rust, and use benchmarks and tests to check how it behaves.
 
-[Portfolio](https://amar-asfaw.vercel.app) · [LinkedIn](https://www.linkedin.com/in/amar-asfaw-/) · [Email](mailto:amarasfaw1077@gmail.com)
+[Portfolio](https://amarasfaw.com/) · [LinkedIn](https://www.linkedin.com/in/amar-asfaw-/) · [Email](mailto:amar@amarasfaw.com)
 
-## Selected work
+## Selected projects
 
-| Project | Engineering focus |
+| Project | What I built |
 | --- | --- |
-| [LLM Inference Runtime](https://github.com/amxson/llm-inference-runtime) | Language-model inference systems |
-| [EasyBid](https://github.com/amxson/EasyBid) | Auction bidding, transactional updates, account recovery, and role-based access |
-| [ResolveAI Support Platform](https://github.com/amxson/resolveai-support-platform) | Support-ticket triage and review, with a no-key demo and an optional AI workflow |
-| [AI Inference over gRPC](https://github.com/amxson/ai-inference-grpc) | Four RPC patterns, bounded streaming requests, and a replaceable inference adapter |
-| [GPT from Scratch](https://github.com/amxson/gpt-from-scratch-shakespeare) | A character-level decoder Transformer implemented in PyTorch |
-| [Amharic Word Embeddings](https://github.com/amxson/amharic-word-embeddings-from-scratch) | Skip-gram, manual gradients, numerical checks, and reproducible experiments |
+| [LLM Inference Runtime](https://github.com/amxson/llm-inference-runtime) · [Live profiler](https://llm.amarasfaw.com/#/runtime) | A PyTorch runtime with request-local KV caching, continuous batching, and token streaming. Qwen2.5-0.5B reached **76.8 tokens/s at four concurrent requests** on an NVIDIA T4 and matched vLLM on all 720 paired FP32 outputs. |
+| [Recall](https://github.com/amxson/recall) · [Search demo](https://recall.amarasfaw.com/) | A local-first Chrome extension that searches saved pages using BM25 and on-device embeddings in Rust and WebAssembly. It ranked the relevant passage first for **47 of 50 queries** across 40 FastAPI docs, with **0.28 ms median retrieval latency** on that benchmark. |
+| [ResolveAI](https://github.com/amxson/resolveai-support-platform) · [Support demo](https://resolveai.amarasfaw.com/) | A FastAPI support workspace that triages tickets, retrieves policies, drafts replies, and routes cases for review or escalation. The public demo runs on sample tickets and requires no API key. |
 
-ResolveAI uses fictional support data. The model projects are small experiments intended to make the underlying algorithms inspectable.
+## Smaller builds
 
-## Tools I use
-
-**Models and data:** Python, PyTorch, NumPy, scikit-learn  
-**Services:** FastAPI, Node.js, Express, gRPC, PostgreSQL, MongoDB  
-**Interfaces and delivery:** React, TypeScript, Docker, GitHub Actions, Vercel
-
-I keep setup instructions, tests, and known limitations close to the code. Coursework and early exercises remain separate from the projects featured above.
+- [AI Inference over gRPC](https://github.com/amxson/ai-inference-grpc) implements unary and all three streaming RPC patterns through a shared inference adapter.
+- [Inside the Backward Pass](https://github.com/amxson/inside-the-backward-pass) implements a small neural network in NumPy and checks its backpropagation gradients against finite differences.
+- [Amharic Word Embeddings from Scratch](https://github.com/amxson/amharic-word-embeddings-from-scratch) trains Skip-gram embeddings with manual gradients and the Python standard library.
